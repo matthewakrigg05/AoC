@@ -1,4 +1,4 @@
-// Command mapped to coderunner:npx --yes --package=tsx@4.20.6 tsx "d:\AoC\day2\solution.ts"
+// Command to run: npx --yes --package=tsx@4.20.6 tsx "d:\AoC\day2\solution.ts"
 
 import * as fs from 'fs';
 

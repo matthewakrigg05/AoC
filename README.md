@@ -32,3 +32,4 @@ Languages in the spinner:
 
 - Day 1: Kotlin
 - Day 2: Typescript
+- Day 3: C#
