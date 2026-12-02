@@ -1,9 +1,20 @@
 // Command mapped to coderunner:npx --yes --package=tsx@4.20.6 tsx "d:\AoC\day2\solution.ts"
 
 import * as fs from 'fs';
-import dist from './common';
 
 var text = fs.readFileSync('./day2/inputs/day2_input.txt', 'utf8').trim();
+
+function dist(sequence: string, current: string, target: string) {
+    const sequenceLength = sequence.length;
+    const currentIndex = sequence.indexOf(current);
+    const targetIndex = sequence.indexOf(target);
+
+    const distance = currentIndex === targetIndex
+        ? sequenceLength
+        : (targetIndex - currentIndex + sequenceLength) % sequenceLength;
+
+    return [distance, target];
+}
 
 // Part 1
 const sequence: string = 'roygbv';
