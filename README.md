@@ -30,6 +30,6 @@ Languages in the spinner:
 
 ### Languages x Day
 
-- Day 1: Kotlin
-- Day 2: Typescript
-- Day 3: C#
+- Day 1: Kotlin ~30m
+- Day 2: Typescript ~1h10
+- Day 3: C# ~1h
