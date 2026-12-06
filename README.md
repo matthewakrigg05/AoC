@@ -33,3 +33,7 @@ Languages in the spinner:
 - Day 1: Kotlin ~30m
 - Day 2: Typescript ~1h10
 - Day 3: C# ~1h
+- Day 4: Rust ~2h 
+- Day 5: Swift
+- Day 6: Python
+- Day 7: C#
