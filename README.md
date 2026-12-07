@@ -34,6 +34,6 @@ Languages in the spinner:
 - Day 2: Typescript ~1h10
 - Day 3: C# ~1h
 - Day 4: Rust ~2h 
-- Day 5: Swift
-- Day 6: Python
-- Day 7: C#
+- Day 5: Swift ~2h30 
+- Day 6: Python ~1h30
+- Day 7: C# ~3h
